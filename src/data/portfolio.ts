@@ -5,7 +5,7 @@ export const profile = {
   name: "Najaf Abbas",
   headline: "Computational Finance Student at NED University",
   tagline:
-    "I work at the intersection of finance and code — risk, data and Python — and I build things for the web along the way.",
+    "I work at the intersection of finance and code — financial data, data science and Python — and I am building my skills in AI and machine learning.",
   location: "Karachi, Pakistan",
   email: "najafabbas2005@gmail.com",
   // Digits only, including country code (no +, spaces or dashes).
@@ -14,7 +14,8 @@ export const profile = {
   avatarUrl: "", // e.g. "/avatar.jpg" — placed in the public/ folder
   about: [
     "I am a Computational Finance undergraduate at NED University of Engineering and Technology, currently interning with the risk function at the State Bank of Pakistan.",
-    "I enjoy combining quantitative finance with programming — Python, data analysis and web development — and I stay active on campus through the Google Developer Group and Quants Society.",
+    "My focus is financial data and data science, and I am actively developing my skills in AI and machine learning so I can apply them to problems in my field — pricing, risk and market data.",
+    "Alongside my degree I stay active on campus through the Google Developer Group and the Quants Society.",
   ],
 };
 
@@ -105,19 +106,10 @@ export const education: Education[] = [
     degree: "Bachelor's degree, Computational Finance",
     institution: "NED University of Engineering and Technology",
     period: "Oct 2023 — 2027",
-    details: ["Skills: Python, cost accounting, quantitative finance and data analysis."],
-  },
-  {
-    degree: "Pre-Engineering (Intermediate)",
-    institution: "Jinnah Govt College Nazimabad",
-    period: "Oct 2021 — Sep 2023",
-    details: ["Grade: A"],
-  },
-  {
-    degree: "Matriculation",
-    institution: "Al Murtaza School",
-    period: "2009 — Jun 2021",
-    details: ["Grade: A", "Activities: team leader and class representative."],
+    details: [
+      "Coursework and self-study across Python, quantitative finance, cost accounting and data analysis.",
+      "Currently building skills in AI and machine learning applied to financial data.",
+    ],
   },
 ];
 
@@ -158,8 +150,12 @@ export const projects: Project[] = [
 export const skills: { group: string; items: string[] }[] = [
   { group: "Programming", items: ["Python", "JavaScript", "SQL", "HTML & CSS"] },
   {
+    group: "AI & Data Science",
+    items: ["Machine Learning", "Data Analysis", "Financial Data", "pandas & NumPy"],
+  },
+  {
     group: "Finance & Risk",
-    items: ["Risk Management", "Enterprise Risk Management", "Cost Accounting", "Data Analysis"],
+    items: ["Risk Management", "Enterprise Risk Management", "Cost Accounting", "Quantitative Finance"],
   },
   { group: "Tools", items: ["Excel", "Git & GitHub", "PowerPoint", "Adobe Lightroom"] },
   {
