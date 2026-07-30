@@ -148,18 +148,8 @@ export const projects: Project[] = [
 ];
 
 export const skills: { group: string; items: string[] }[] = [
-  { group: "Programming", items: ["Python", "JavaScript", "SQL", "HTML & CSS"] },
-  {
-    group: "AI & Data Science",
-    items: ["Machine Learning", "Data Analysis", "Financial Data", "pandas & NumPy"],
-  },
-  {
-    group: "Finance & Risk",
-    items: ["Risk Management", "Enterprise Risk Management", "Cost Accounting", "Quantitative Finance"],
-  },
-  { group: "Tools", items: ["Excel", "Git & GitHub", "PowerPoint", "Adobe Lightroom"] },
-  {
-    group: "Other",
-    items: ["Event Management", "Event Planning", "Photography", "Videography", "Communication"],
-  },
+  { group: "Programming", items: ["Python", "SQL", "HTML & CSS"] },
+  { group: "Libraries", items: ["NumPy", "pandas", "Matplotlib", "Seaborn"] },
+  { group: "Frameworks", items: ["scikit-learn", "TensorFlow", "PyTorch"] },
+  { group: "Tools", items: ["Git & GitHub", "Figma", "Excel"] },
 ];
