@@ -9,7 +9,7 @@ export const profile = {
   location: "Pakistan",
   email: "najafabbas2005@gmail.com",
   // Digits only, including country code (no +, spaces or dashes).
-  whatsapp: "923000000000",
+  whatsapp: "923232248742",
   resumeUrl: "", // e.g. "/resume.pdf" — placed in the public/ folder
   avatarUrl: "", // e.g. "/avatar.jpg" — placed in the public/ folder
   about: [
@@ -26,7 +26,7 @@ export type SocialLink = {
 
 export const socials: SocialLink[] = [
   { label: "GitHub", href: "https://github.com/NajafAbbas1", icon: "github" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/najafabbas", icon: "linkedin" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/najaf-abbas/", icon: "linkedin" },
   {
     label: "WhatsApp",
     href: `https://wa.me/${profile.whatsapp}?text=${encodeURIComponent(
@@ -35,8 +35,8 @@ export const socials: SocialLink[] = [
     icon: "whatsapp",
   },
   { label: "Email", href: `mailto:${profile.email}`, icon: "mail" },
-  { label: "X", href: "https://x.com/najafabbas", icon: "x" },
-  { label: "Instagram", href: "https://www.instagram.com/najafabbas", icon: "instagram" },
+  { label: "X", href: "https://x.com/najaf91742", icon: "x" },
+  { label: "Instagram", href: "https://www.instagram.com/najaffabbas", icon: "instagram" },
 ];
 
 export type Experience = {
