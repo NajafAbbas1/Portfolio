@@ -1,5 +1,7 @@
 # Personal Portfolio
 
+**Live site: https://najafabbas1.github.io/Portfolio/**
+
 Single-page portfolio built with React, TypeScript, Vite and Tailwind CSS. Sections: hero, about,
 professional experience, education, projects, skills and contact (GitHub, LinkedIn, WhatsApp, email
 and other socials).
