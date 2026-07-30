@@ -3,9 +3,9 @@
 
 export const profile = {
   name: "Najaf Abbas",
-  headline: "Software Engineer",
+  headline: "Computational Finance Student at NED University",
   tagline:
-    "I build fast, accessible web applications and enjoy turning ideas into products people actually use.",
+    "I work at the intersection of finance and code — risk, data and Python — and I build things for the web along the way.",
   location: "Karachi, Pakistan",
   email: "najafabbas2005@gmail.com",
   // Digits only, including country code (no +, spaces or dashes).
@@ -13,8 +13,8 @@ export const profile = {
   resumeUrl: "", // e.g. "/resume.pdf" — placed in the public/ folder
   avatarUrl: "", // e.g. "/avatar.jpg" — placed in the public/ folder
   about: [
-    "I am a software engineer focused on building end-to-end web products, from database schema to polished user interface.",
-    "I care about clean architecture, readable code and shipping features that solve real problems. Outside of work I contribute to open source and keep learning new parts of the stack.",
+    "I am a Computational Finance undergraduate at NED University of Engineering and Technology, currently interning with the risk function at the State Bank of Pakistan.",
+    "I enjoy combining quantitative finance with programming — Python, data analysis and web development — and I stay active on campus through the Google Developer Group and Quants Society.",
   ],
 };
 
@@ -102,15 +102,22 @@ export type Education = {
 
 export const education: Education[] = [
   {
-    degree: "BS Computer Science",
-    institution: "University Name",
-    period: "2022 — 2026",
-    details: ["Relevant coursework: Data Structures, Algorithms, Databases, Operating Systems."],
+    degree: "Bachelor's degree, Computational Finance",
+    institution: "NED University of Engineering and Technology",
+    period: "Oct 2023 — 2027",
+    details: ["Skills: Python, cost accounting, quantitative finance and data analysis."],
   },
   {
-    degree: "Intermediate (Pre-Engineering)",
-    institution: "College Name",
-    period: "2020 — 2022",
+    degree: "Pre-Engineering (Intermediate)",
+    institution: "Jinnah Govt College Nazimabad",
+    period: "Oct 2021 — Sep 2023",
+    details: ["Grade: A"],
+  },
+  {
+    degree: "Matriculation",
+    institution: "Al Murtaza School",
+    period: "2009 — Jun 2021",
+    details: ["Grade: A", "Activities: team leader and class representative."],
   },
 ];
 
@@ -149,8 +156,14 @@ export const projects: Project[] = [
 ];
 
 export const skills: { group: string; items: string[] }[] = [
-  { group: "Languages", items: ["TypeScript", "JavaScript", "Python", "SQL", "C++"] },
-  { group: "Frontend", items: ["React", "Next.js", "Tailwind CSS", "HTML", "CSS"] },
-  { group: "Backend", items: ["Node.js", "Express", "FastAPI", "PostgreSQL", "MongoDB"] },
-  { group: "Tools", items: ["Git", "Docker", "Linux", "CI/CD", "Figma"] },
+  { group: "Programming", items: ["Python", "JavaScript", "SQL", "HTML & CSS"] },
+  {
+    group: "Finance & Risk",
+    items: ["Risk Management", "Enterprise Risk Management", "Cost Accounting", "Data Analysis"],
+  },
+  { group: "Tools", items: ["Excel", "Git & GitHub", "PowerPoint", "Adobe Lightroom"] },
+  {
+    group: "Other",
+    items: ["Event Management", "Event Planning", "Photography", "Videography", "Communication"],
+  },
 ];
