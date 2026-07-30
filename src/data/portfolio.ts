@@ -6,7 +6,7 @@ export const profile = {
   headline: "Software Engineer",
   tagline:
     "I build fast, accessible web applications and enjoy turning ideas into products people actually use.",
-  location: "Pakistan",
+  location: "Karachi, Pakistan",
   email: "najafabbas2005@gmail.com",
   // Digits only, including country code (no +, spaces or dashes).
   whatsapp: "923232248742",
@@ -51,27 +51,45 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
-    role: "Software Engineer",
-    company: "Company Name",
-    period: "2024 — Present",
-    location: "Remote",
+    role: "Intern",
+    company: "State Bank of Pakistan (SBP)",
+    period: "Jun 2026 — Present",
+    location: "Karachi Division, Sindh, Pakistan · On-site",
     highlights: [
-      "Built and shipped features across the stack for a product used by thousands of users.",
-      "Improved page load performance by optimising bundle size and database queries.",
-      "Collaborated with design and product to scope, estimate and deliver releases.",
+      "Internship with the risk function, working on risk management and enterprise risk management workstreams.",
     ],
-    stack: ["TypeScript", "React", "Node.js", "PostgreSQL"],
+    stack: ["Risk Management", "Enterprise Risk Management"],
   },
   {
-    role: "Software Engineering Intern",
-    company: "Company Name",
-    period: "2023 — 2024",
-    location: "Onsite",
+    role: "Events Team Member",
+    company: "Google Developer Group on Campus — NEDUET",
+    period: "Nov 2025 — May 2026",
+    location: "Karachi, Pakistan · Part-time",
     highlights: [
-      "Implemented REST endpoints and automated tests for the internal dashboard.",
-      "Fixed reported bugs and wrote documentation for onboarding new contributors.",
+      "Planned and ran on-campus developer events and workshops as part of the events team.",
     ],
-    stack: ["Python", "Django", "Docker"],
+    stack: ["Event Management", "Event Planning"],
+  },
+  {
+    role: "Director of Photography",
+    company: "Quants Society",
+    period: "Oct 2025 — May 2026",
+    location: "Karachi, Pakistan · Part-time",
+    highlights: [
+      "Led the photography and videography domain, covering society events end to end.",
+      "Conducted walk-in interviews to recruit and onboard the photography team.",
+    ],
+    stack: ["Photography", "Event Photography", "Videography"],
+  },
+  {
+    role: "Student Brand Ambassador",
+    company: "DataCrumbs",
+    period: "Dec 2025 — Feb 2026",
+    location: "Remote · Internship",
+    highlights: [
+      "Represented DataCrumbs on campus, promoting its data and AI programs to students.",
+    ],
+    stack: ["Marketing", "Communication"],
   },
 ];
 
